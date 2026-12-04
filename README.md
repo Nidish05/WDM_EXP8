@@ -1,4 +1,5 @@
 ### EX8 Web Scraping On E-commerce platform using BeautifulSoup
+### Date:04-12-2026
 ### Name: Nidishkumar S
 ### Reg. No: 212224040218
 ### AIM: To perform Web Scraping on Amazon using (beautifulsoup) Python.
